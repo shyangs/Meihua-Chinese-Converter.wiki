@@ -1,32 +1,34 @@
 Welcome to the Meihua-Chinese-Converter wiki!
-* 勋、勛、勳
+* 勋(\u52CB)、勛(\u52DB)、勳(\u52F3)
 ** 勋 => 勛 // 一簡對一繁
 ** 勳為「勛」的異體字。 ref: 教育部重編國語辭典修訂本
 ** 張勳，人名。張勳復辟。
-* 岽、崬、崠
+* 岽(\u5CBD)、崬(\u5D2C) ／ 崠(\u5D20)
 ** 岽 => 崬 // 一簡對一繁 ref: http://chardb.iis.sinica.edu.tw/char/10444
 ** 崬為正字。 ref: http://dict.variants.moe.edu.tw/yitic/frc/frc02826.htm
 ** 崠為正字。 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb00826.htm
-* 棂、欞、櫺
+* 棂(\u68C2)、欞(\u6B1E)、櫺(\u6AFA)
 ** 棂 => 櫺 // 一簡對一繁
 ** 欞為「櫺」的異體字。 ref: 欞 http://dict.variants.moe.edu.tw/yitic/frc/frc05628.htm , 櫺 http://dict.variants.moe.edu.tw/yitib/frb/frb01898.htm 
-* 牦、氂、犛
+* 牦(\u7266)、氂(\u6C02)、犛(\u729B)
 ** 牦 => 犛 // 一簡對一繁
 ** 氂為「犛」的異體字。 ref: 氂 http://dict.variants.moe.edu.tw/yitib/frb/frb01993.htm , 犛 http://dict.variants.moe.edu.tw/yitia/fra/fra02504.htm
-* 瘘、瘺、瘻
-** ?
+* 瘘(\u7618)、瘺(\u763A)、瘻(\u763B)、胩(\u80E9)
+** 瘘 => 瘺
+** 瘻 => 瘺
+** 瘻為「瘺」的異體字。 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb02796.htm
 * 蘖(\u8616)、櫱(\u6AF1) ／ 蘗(\u8617)  ／ 薜(\u859C)
+** 蘖(\u8616) => 櫱(\u6AF1)
 ** 這是三組字，前兩字一組蘖(\u8616)、櫱(\u6AF1)，後兩字各一組蘗(\u8617) 、薜(\u859C)。
 ** 前兩字，從字形演變來看，「櫱(\u6AF1)」較蘖(\u8616)存古。
 *** 櫱(\u6AF1)是正字；蘖(\u8616)為「櫱(\u6AF1)」的異體字。 ref: 櫱(\u6AF1) http://dict.variants.moe.edu.tw/yitib/frb/frb01897.htm
 ** 蘗(\u8617)是正字。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra03599.htm
 ** 薜(\u859C)是正字。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra03573.htm
-* 锨、鍁、杴
+* 锨(\u9528)、杴(\u6774)、鍁(\u9341)
 ** 锨 => 杴 // 一簡對一繁
 ** 現行簡化字锨，台灣規範字(Big5)作杴，不作鍁，杴是一種掘土工具，用鐵或用木制成；玉篇：”杴，耕土具”。 ref: http://chinese.exponode.com/5_5.htm
 * 鞒(\u9792)、鞽(\u97BD)、屩(\u5C69) ／ 橇(\u6A47)
 ** 鞒 => 屩
-** 鞽 => 屩
 ** 屩(\u5C69) 是正字。意為草鞋。說文解字：「屩，履也。」 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb00777.htm
 ** 橇(\u6A47) 是正字。在泥地上行走或雪地裡滑行的工具。如：「雪橇」。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra02029.htm
 * 馕(\u9995)、饢(\u9962) ／ 饟(\u995F)
