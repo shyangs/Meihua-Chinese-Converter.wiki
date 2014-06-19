@@ -29,3 +29,7 @@ Welcome to the Meihua-Chinese-Converter wiki!
 ** 鞽 => 屩
 ** 屩(\u5C69) 是正字。意為草鞋。說文解字：「屩，履也。」 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb00777.htm
 ** 橇(\u6A47) 是正字。在泥地上行走或雪地裡滑行的工具。如：「雪橇」。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra02029.htm
+* 馕(\u9995)、饢(\u9962) ／ 饟(\u995F)
+** 馕 => 饢 // 一簡對一繁 http://chardb.iis.sinica.edu.tw/char/26137
+** 饢(\u9962) 是正字。 ref: http://dict.variants.moe.edu.tw/yitin/frn/frn00463.htm
+** 饟(\u995F) 是正字。 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb05763.htm
