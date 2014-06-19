@@ -15,10 +15,17 @@ Welcome to the Meihua-Chinese-Converter wiki!
 ** 氂為「犛」的異體字。 ref: 氂 http://dict.variants.moe.edu.tw/yitib/frb/frb01993.htm , 犛 http://dict.variants.moe.edu.tw/yitia/fra/fra02504.htm
 * 瘘、瘺、瘻
 ** ?
-* 蘖(\u8616)、櫱(\u6AF1) ／ 蘗(\u8617) 、薜(\u859C)
-** 這是兩組字，前兩字一組蘖(\u8616)、櫱(\u6AF1)，後兩字一組蘗(\u8617) 、薜(\u859C)。
-** 第一組，從字形演變來看，「櫱(\u6AF1)」較蘖(\u8616)存古。
-*** 櫱(\u6AF1)是正字；蘖(\u8616)為「櫱(\u6AF1)」的異體字。 ref: 櫱(\u6AF1) http://dict.variants.moe.edu.tw/yitib/frb/frb01897.htm , 蘖(\u8616) http://dict.variants.moe.edu.tw/yitib/frb/frb01897.htm
+* 蘖(\u8616)、櫱(\u6AF1) ／ 蘗(\u8617)  ／ 薜(\u859C)
+** 這是三組字，前兩字一組蘖(\u8616)、櫱(\u6AF1)，後兩字各一組蘗(\u8617) 、薜(\u859C)。
+** 前兩字，從字形演變來看，「櫱(\u6AF1)」較蘖(\u8616)存古。
+*** 櫱(\u6AF1)是正字；蘖(\u8616)為「櫱(\u6AF1)」的異體字。 ref: 櫱(\u6AF1) http://dict.variants.moe.edu.tw/yitib/frb/frb01897.htm
+** 蘗(\u8617)是正字。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra03599.htm
+** 薜(\u859C)是正字。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra03573.htm
 * 锨、鍁、杴
 ** 锨 => 杴 // 一簡對一繁
 ** 現行簡化字锨，台灣規範字(Big5)作杴，不作鍁，杴是一種掘土工具，用鐵或用木制成；玉篇：”杴，耕土具”。 ref: http://chinese.exponode.com/5_5.htm
+* 鞒(\u9792)、鞽(\u97BD)、屩(\u5C69) ／ 橇(\u6A47)
+** 鞒 => 屩
+** 鞽 => 屩
+** 屩(\u5C69) 是正字。意為草鞋。說文解字：「屩，履也。」 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb00777.htm
+** 橇(\u6A47) 是正字。在泥地上行走或雪地裡滑行的工具。如：「雪橇」。 ref: http://dict.variants.moe.edu.tw/yitia/fra/fra02029.htm
