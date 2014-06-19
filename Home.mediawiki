@@ -33,3 +33,7 @@ Welcome to the Meihua-Chinese-Converter wiki!
 ** 馕 => 饢 // 一簡對一繁 http://chardb.iis.sinica.edu.tw/char/26137
 ** 饢(\u9962) 是正字。 ref: http://dict.variants.moe.edu.tw/yitin/frn/frn00463.htm
 ** 饟(\u995F) 是正字。 ref: http://dict.variants.moe.edu.tw/yitib/frb/frb05763.htm
+* 鳁(\u9CC1)、鰮(\u9C2E)、鰛(\u9C1B)
+** 鳁 => 鰮
+** 鰛 => 鰮
+** 鰮(\u9C2E) 是正字。 ref: http://dict.variants.moe.edu.tw/yitic/frc/frc17375.htm
