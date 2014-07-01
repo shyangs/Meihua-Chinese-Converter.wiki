@@ -15,4 +15,4 @@
 ** [https://ja.wiktionary.org/wiki/Wiktionary:%E4%BA%BA%E5%90%8D%E7%94%A8%E6%BC%A2%E5%AD%97%E3%81%AE%E4%B8%80%E8%A6%A7 Wiktionary:人名用漢字の一覧 - ウィクショナリー日本語版]
 * 新同文堂 [https://github.com/softcup/New-Tongwentang-for-Firefox github]
 ** 0.3.9.6～ [https://addons.mozilla.org/zh-TW/firefox/addon/%E6%96%B0%E5%90%8C%E6%96%87%E5%A0%82-new-tong-wen-tang/versions/ 版本記錄]
-** 20050412, 0.2.6 ～ 0.3.9.3 [http://www.openfoundry.org/of/projects/333/news 專案公告]
+** 20050412, 0.2.6 ～ 0.3.9.3 [http://www.openfoundry.org/of/projects/333/news 專案公告]、[http://forum.moztw.org/viewtopic.php?t=4359 討論]、[http://forum.moztw.org/viewtopic.php?t=12022 討論2]
