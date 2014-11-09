@@ -17,5 +17,5 @@
 * 新同文堂 [https://github.com/softcup/New-Tongwentang-for-Firefox github]
 ** 0.3.9.6～ [https://addons.mozilla.org/zh-TW/firefox/addon/%E6%96%B0%E5%90%8C%E6%96%87%E5%A0%82-new-tong-wen-tang/versions/ 版本記錄]
 ** 20050412, 0.2.6 ～ 0.3.9.3 [http://www.openfoundry.org/of/projects/333/news 專案公告]、[http://forum.moztw.org/viewtopic.php?t=4359 討論]、[http://forum.moztw.org/viewtopic.php?t=12022 討論2]
-* [https://github.com/softcup/New-Tongwentang-for-Firefox 簡繁祕書(hanzitool)]
+* [http://code.google.com/p/hanzitool/ 簡繁祕書(hanzitool)]
 * OpenCC [https://github.com/BYVoid/OpenCC github]
