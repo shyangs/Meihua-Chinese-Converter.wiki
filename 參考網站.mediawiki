@@ -14,8 +14,9 @@
 ** [https://ja.wiktionary.org/wiki/Wiktionary:%E5%B8%B8%E7%94%A8%E6%BC%A2%E5%AD%97%E3%81%AE%E4%B8%80%E8%A6%A7 Wiktionary:常用漢字の一覧 - ウィクショナリー日本語版]
 ** [https://zh.wikipedia.org/wiki/%E4%BA%BA%E5%90%8D%E7%94%A8%E6%BC%A2%E5%AD%97 人名用漢字 - 維基百科，自由的百科全書]
 ** [https://ja.wiktionary.org/wiki/Wiktionary:%E4%BA%BA%E5%90%8D%E7%94%A8%E6%BC%A2%E5%AD%97%E3%81%AE%E4%B8%80%E8%A6%A7 Wiktionary:人名用漢字の一覧 - ウィクショナリー日本語版]
-* 新同文堂 [https://github.com/softcup/New-Tongwentang-for-Firefox github]
+* 新同文堂 [https://github.com/softcup/New-Tongwentang-for-Firefox github]，作者：softcup(臺灣)、passerby(香港)
 ** 0.3.9.6～ [https://addons.mozilla.org/zh-TW/firefox/addon/%E6%96%B0%E5%90%8C%E6%96%87%E5%A0%82-new-tong-wen-tang/versions/ 版本記錄]
 ** 20050412, 0.2.6 ～ 0.3.9.3 [http://www.openfoundry.org/of/projects/333/news 專案公告]、[http://forum.moztw.org/viewtopic.php?t=4359 討論]、[http://forum.moztw.org/viewtopic.php?t=12022 討論2]
-* [http://code.google.com/p/hanzitool/ 簡繁祕書(hanzitool)]
-* OpenCC [https://github.com/BYVoid/OpenCC github]
+* [http://code.google.com/p/hanzitool/ 簡繁祕書(hanzitool)]，作者：danny0838(臺灣)
+* OpenCC [https://github.com/BYVoid/OpenCC github]，作者：BYVoid(河南安陽)
+* ConvertZ，作者：李志成(香港)
