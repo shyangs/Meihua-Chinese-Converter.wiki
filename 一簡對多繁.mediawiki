@@ -10,6 +10,7 @@
 ** 優酪乳：濃稠狀液態，如晶球優酪乳。
 ** 優格：凝膠狀固態，如植物優格(植物の優)。
 * 台风  => 颱風(typhoon)、台風(stage manner, 舞台上的風采)
+* 自制  => 自制(self-control)(e.g.讓孩子養成自制自律的習慣)、自製(Do It Yourself)(e.g.在家自製優格)
 * 台球(Cue sports)
 ** 台灣稱為撞球，在香港稱為桌球。又台灣的桌球是指乒乓球(Table tennis)
 * 链表 => 鏈錶/鍊錶(strand watch)、連結串列(linked list)
